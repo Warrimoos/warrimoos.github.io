@@ -9,6 +9,7 @@ Working list for the website. Items move to "Done" with the commit that shipped 
 - [ ] Refresh the screenshots from the release builds.
 - [ ] iOS builds ship: update the "iPhone version to follow" wording and light up the App Store badges.
 - [ ] African Wildlife Survey reaches Google Play: swap "on its way to Google Play" for a store link on its card.
+- [ ] Warrimoo Wildlife reaches Google Play or the App Store: add the store links to its card.
 
 ## App library
 
