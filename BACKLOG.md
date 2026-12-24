@@ -13,11 +13,11 @@ Working list for the website. Items move to "Done" with the commit that shipped 
 
 ## App library
 
-- [ ] Detail pages still owed for six apps. Lorrikeet, Doc Scanner and Travel Router have theirs.
+- [ ] Detail pages still owed for four apps.
   - Zebra Labels: a desktop app whose label preview is drawn by its Rust core, so it needs captures from the running app.
   - Stuvac: needs its backend running and a sign-in before there is anything to capture, and sample notes rather than real ones.
   - Sotto: a native Android and Wear OS app, so screenshots have to come from a phone and watch or an emulator. The images in its repo belong to the upstream Recly project.
-  - African Wildlife Survey, Warrimoo Wildlife and Safari Sightings: the repos need to be on the laptop first. Their photos are licensed for non-commercial use, so use screens without photo content or get cleared images.
+  - Safari Sightings: the repo needs to be on the laptop first. Most of its photos are licensed for non-commercial use, so use screens without photo content or cleared images.
 - [ ] Voice keyboard and any other new builds: decide whether they join the library.
 - [ ] The app count appears in three places and has to change together: the lead under "The apps", the About section, and the About page on the blog.
 - [ ] New generated app pages: add the app to `PAGES` in the page generator, link its homepage card and add it to `sitemap.xml`.
@@ -38,6 +38,7 @@ Working list for the website. Items move to "Done" with the commit that shipped 
 
 ## Done
 
+- [x] Detail pages for Warrimoo Wildlife and African Wildlife Survey, using screens without non-commercial photos (24 Dec 2026).
 - [x] Repositioned from pet-care studio to app studio (24 Dec 2026).
 - [x] Eagle icon replacing the paw, with PNG and apple-touch-icon fallbacks, across site and blog (24 Dec 2026).
 - [x] App library added: four wildlife and travel apps, five tools for our own use (24 Dec 2026).
