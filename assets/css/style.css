@@ -60,6 +60,10 @@
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
+  /* Decorative blobs overhang the right edge. Clipping at the root as well as the
+     body stops phones widening the page to fit them, which pushed the menu button
+     off the right of the screen. */
+  overflow-x: clip;
 }
 
 body {
@@ -125,28 +129,8 @@ button { font: inherit; cursor: pointer; }
 .section { padding-block: clamp(4rem, 9vw, 7rem); position: relative; }
 .section--tight { padding-block: clamp(3rem, 6vw, 4.5rem); }
 
-.eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  font-family: var(--font-display);
-  font-weight: 500;
-  font-size: 0.95rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--lagoon-700);
-  margin-bottom: 1rem;
-}
-.eyebrow::before {
-  content: "";
-  width: 26px; height: 3px;
-  border-radius: 2px;
-  background: var(--coral);
-}
-
 .section-head { max-width: 620px; margin-bottom: clamp(2rem, 5vw, 3.5rem); }
 .section-head--center { margin-inline: auto; text-align: center; }
-.section-head--center .eyebrow { justify-content: center; }
 
 .lead { font-size: clamp(1.1rem, 0.6vw + 1rem, 1.3rem); color: var(--ink-soft); }
 
@@ -733,29 +717,9 @@ body.nav-locked { overflow: hidden; }
   max-width: 760px;
 }
 
-.hero__kicker {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  font-family: var(--font-display);
-  font-weight: 500;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  font-size: 0.85rem;
-  color: var(--sun);
-  background: rgba(13, 38, 54, 0.45);
-  border: 1px solid rgba(255, 194, 71, 0.4);
-  padding: 0.5rem 1rem;
-  border-radius: var(--r-pill);
-  backdrop-filter: blur(6px);
-  -webkit-backdrop-filter: blur(6px);
-  margin-bottom: 1.4rem;
-  opacity: 0;
-  animation: rise-in 0.8s var(--ease-out) 0.15s forwards;
-}
-.hero__kicker svg { width: 19px; height: 19px; flex: 0 0 auto; }
-
 .hero__title {
+  /* sized so "from Port Macquarie" stays on one line on a phone */
+  font-size: clamp(1.9rem, 8.3vw + 0.16rem, 4.5rem);
   color: #fff;
   text-shadow: 0 2px 8px rgba(13, 38, 54, 0.3);
   margin-bottom: 1.1rem;
@@ -866,42 +830,6 @@ body.nav-locked { overflow: hidden; }
 .wave-divider--flip path { animation-direction: reverse; }
 @keyframes wave-slide {
   to { transform: translateX(-2880px); }
-}
-
-/* ---------- 8. Marquee ---------- */
-.marquee {
-  --gap: clamp(2rem, 5vw, 3.5rem);
-  overflow: clip;
-  padding-block: 1.3rem;
-  background: var(--sand-100);
-  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
-  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
-}
-.marquee__track {
-  display: flex;
-  align-items: center;
-  gap: var(--gap);
-  width: max-content;
-  animation: marquee-x 30s linear infinite;
-}
-.marquee:hover .marquee__track { animation-play-state: paused; }
-.marquee__item {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.7rem;
-  font-family: var(--font-display);
-  font-weight: 500;
-  font-size: 1.1rem;
-  color: var(--ink-soft);
-  white-space: nowrap;
-}
-.marquee__item svg { width: 22px; height: 22px; color: var(--coral); }
-.marquee__item:nth-child(4n+2) svg { color: var(--lagoon); }
-.marquee__item:nth-child(4n+3) svg { color: var(--sun-deep); }
-.marquee__item:nth-child(4n) svg   { color: var(--ocean); }
-
-@keyframes marquee-x {
-  to { transform: translateX(calc(-50% - var(--gap) / 2)); }
 }
 
 /* ---------- 8b. Under-water fish ---------- */
@@ -1054,10 +982,9 @@ a.clay-card { text-decoration: none; color: inherit; display: block; }
 .app-title-row .app-status {
   display: inline-block;
   margin-top: 0.3rem;
-  font-size: 0.82rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.35;
   color: var(--lagoon-700);
 }
 
@@ -1078,10 +1005,9 @@ a.clay-card { text-decoration: none; color: inherit; display: block; }
 .app-card__status {
   display: block;
   margin-top: 0.15rem;
-  font-size: 0.74rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.35;
   color: var(--lagoon-700);
 }
 .app-card p { margin: 0; }
@@ -1202,10 +1128,6 @@ a.clay-card { text-decoration: none; color: inherit; display: block; }
 }
 .story__art img { width: 100%; height: 100%; object-fit: cover; }
 
-.stat-row { display: flex; flex-wrap: wrap; gap: 1.6rem 2.4rem; margin-top: 1.6rem; }
-.stat { font-family: var(--font-display); }
-.stat b { display: block; font-size: 1.9rem; font-weight: 600; color: var(--ink); line-height: 1.1; }
-.stat span { font-size: 0.95rem; color: var(--ink-soft); }
 
 /* ---------- 12. Ink band (contact / footer zone) ---------- */
 .ink-band {
@@ -1218,6 +1140,8 @@ a.clay-card { text-decoration: none; color: inherit; display: block; }
 .ink-band h2, .ink-band h3 { color: var(--cream); }
 .ink-band a { color: var(--sun); }
 .ink-band a:hover { color: #FFD66B; }
+/* the link colour above must not repaint the coral button text, which is ink for contrast */
+.ink-band a.btn--coral, .ink-band a.btn--coral:hover { color: var(--ink); }
 
 .contact-card {
   text-align: center;
@@ -1239,9 +1163,8 @@ a.clay-card { text-decoration: none; color: inherit; display: block; }
 .footer-cols { display: grid; gap: 1.6rem; grid-template-columns: repeat(2, 1fr); }
 .footer-col h4 {
   color: var(--cream);
-  font-size: 0.85rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-size: 1.05rem;
+  font-weight: 500;
   margin-bottom: 0.8rem;
 }
 .footer-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.55rem; }
@@ -1426,6 +1349,64 @@ a.clay-card { text-decoration: none; color: inherit; display: block; }
   text-transform: uppercase;
 }
 
+/* ---------- 17b. Workshop app pages: hero buttons, spec sheet, onward links ---------- */
+/* same row as .hero__cta, minus the homepage's delayed entrance */
+.page-cta { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-top: 1.6rem; }
+
+/* apps with no icon of their own get a tinted bubble beside the title */
+.app-title-row .icon-bubble {
+  flex: 0 0 auto;
+  width: 64px; height: 64px;
+  margin-bottom: 0;
+  border-radius: 18px;
+  box-shadow: var(--shadow-soft);
+}
+.app-title-row .icon-bubble svg { width: 32px; height: 32px; }
+
+.spec-sheet {
+  display: grid;
+  gap: clamp(1.8rem, 5vw, 3.5rem);
+  align-items: start;
+  position: relative;
+  z-index: 1;
+}
+@media (min-width: 900px) {
+  .spec-sheet { grid-template-columns: 0.85fr 1.15fr; }
+}
+.spec {
+  margin: 0;
+  background: var(--card);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-clay);
+  padding: clamp(0.5rem, 2vw, 0.9rem) clamp(1.3rem, 3vw, 2rem);
+}
+.spec > div {
+  display: grid;
+  gap: 0.15rem 1.2rem;
+  padding: 0.95rem 0;
+  border-bottom: 1.5px dashed var(--sand-300);
+}
+.spec > div:last-child { border-bottom: 0; }
+@media (min-width: 560px) {
+  .spec > div { grid-template-columns: 8.5rem 1fr; align-items: baseline; }
+}
+.spec dt {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1rem;
+  color: var(--lagoon-700);
+}
+.spec dd { margin: 0; color: var(--ink); }
+
+.onward__label {
+  margin: 1.8rem 0 0;
+  font-family: var(--font-display);
+  font-weight: 500;
+  color: var(--ink);
+}
+.onward { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.7rem; }
+.onward .btn { min-height: 46px; padding: 0.55rem 1.15rem; font-size: 0.95rem; }
+
 /* ---------- 18. Paw scroll-top FAB ---------- */
 .paw-fab {
   position: fixed;
@@ -1548,8 +1529,7 @@ a.clay-card { text-decoration: none; color: inherit; display: block; }
     transition-duration: 0.01ms !important;
   }
   .hero__title .word > span { transform: none; animation: none; }
-  .hero__kicker, .hero__sub, .hero__cta, .hero__scrollcue { opacity: 1; animation: none; }
-  .marquee__track { animation: none; }
+  .hero__sub, .hero__cta, .hero__scrollcue { opacity: 1; animation: none; }
   [data-reveal] { opacity: 1; transform: none; transition: none; }
   .phone--float, .float-chip, .phone::after { animation: none; }
   .hero__birds, .hero__bubbles, .fish-layer, .bird-splash, .hero__whale { display: none; }

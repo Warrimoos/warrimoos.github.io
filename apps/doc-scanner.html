@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- GitHub Pages can't send security headers, so CSP + referrer ship as meta tags -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Doc Scanner | Scan documents to PDF and send them | Warrimoo</title>
+  <meta name="description" content="Doc Scanner photographs a document or a whiteboard, turns it into a clean A4 PDF and sends it to email, OneDrive or OneNote. An Android tool from Australian app studio Warrimoo.">
+  <meta name="theme-color" content="#16384C">
+  <link rel="canonical" href="https://warrimoo.net/apps/doc-scanner.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Doc Scanner | Scan documents to PDF and send them">
+  <meta property="og:description" content="An Android app that photographs a document or whiteboard, turns it into a clean A4 PDF and sends it to email, OneDrive or OneNote.">
+  <meta property="og:url" content="https://warrimoo.net/apps/doc-scanner.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;500;600;700&family=Fredoka:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../index.html" aria-label="Warrimoo home">
+        <img class="brand__glyph" src="../assets/img/favicon.svg" alt="" width="38" height="38">
+        warrimoo
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../index.html#apps">Apps</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#contact">Contact</a>
+        <a href="https://blog.warrimoo.net">Blog</a>
+        <a class="nav-cta" href="../index.html#apps">Our apps</a>
+      </nav>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+    <a href="../index.html">Home</a>
+    <a href="../index.html#apps">All apps</a>
+    <a href="doc-scanner.html" aria-current="page">Doc Scanner</a>
+    <a href="../index.html#contact">Contact</a>
+    <a href="https://blog.warrimoo.net">Blog</a>
+    <svg class="mobile-nav__paw" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="color:var(--cream)">
+      <path transform="translate(0 1.1) scale(.375)" d="M32 13 C34 13 35.5 15 36.5 18 C43 16.5 51 14.5 59 16 L55.2 18.4 L58 19.4 L54.6 21.2 L56.6 22.6 L54 24.4 C49 23.2 43 24.6 38 29 L36 34 L38.5 40 L32 45 L25.5 40 L28 34 L26 29 C21 24.6 15 23.2 10 24.4 L7.4 22.6 L9.4 21.2 L6 19.4 L8.8 18.4 L5 16 C13 14.5 21 16.5 27.5 18 C28.5 15 30 13 32 13 Z"/>
+    </svg>
+  </nav>
+
+  <main id="main">
+
+    <!-- ============ APP HERO ============ -->
+    <section class="page-hero">
+      <svg class="page-hero__paws" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path transform="translate(0 1.1) scale(.375)" d="M32 13 C34 13 35.5 15 36.5 18 C43 16.5 51 14.5 59 16 L55.2 18.4 L58 19.4 L54.6 21.2 L56.6 22.6 L54 24.4 C49 23.2 43 24.6 38 29 L36 34 L38.5 40 L32 45 L25.5 40 L28 34 L26 29 C21 24.6 15 23.2 10 24.4 L7.4 22.6 L9.4 21.2 L6 19.4 L8.8 18.4 L5 16 C13 14.5 21 16.5 27.5 18 C28.5 15 30 13 32 13 Z"/>
+      </svg>
+      <div class="container">
+        <div class="showcase">
+          <div data-reveal>
+            <div class="app-title-row">
+              <img src="../assets/img/doc-scanner/app-icon.webp" alt="Doc Scanner app icon" width="64" height="64">
+              <div>
+                <h1 style="font-size:clamp(2.2rem,4.5vw + 1rem,3.6rem)">Doc Scanner</h1>
+                <span class="app-status" style="color:#C9B6EB">In daily use on Android</span>
+              </div>
+            </div>
+            <p class="lead">Doc Scanner photographs a document or a whiteboard, turns it into a clean A4 PDF and sends it where it needs to go.</p>
+            <p>It was written so that scanning a receipt takes a few seconds. When the camera is pointed at a page, the app finds the edges, squares the page up and cleans the image, and a document with several pages comes out as a single PDF.</p>
+            <p>The scan can then go to an email addressed to a saved recipient, to a folder on the phone, to OneDrive or to a OneNote section, and if several of those are ticked a single tap sends it to all of them.</p>
+            <div class="page-cta">
+              <a class="btn btn--coral" href="#screens">
+                See the screenshots
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+              </a>
+              <a class="btn btn--ghost" href="../index.html#apps">All apps</a>
+            </div>
+            <p style="font-size:.9rem;opacity:.7;margin-top:1.2rem">Doc Scanner is installed directly on the phones that use it and is not in an app store, and the screenshots here use sample scans.</p>
+          </div>
+          <div class="showcase__phone" data-reveal="pop" style="--d:.15s">
+            <div class="phone phone--float">
+              <div class="phone__notch" aria-hidden="true"></div>
+              <div class="phone__screen">
+                <img src="../assets/img/doc-scanner/screen-send.webp" alt="Doc Scanner send screen: a two-page A4 PDF with format choices PDF, JPEG and Compress, and export choices Email, Save to device, OneDrive and OneNote" width="390" height="844">
+              </div>
+            </div>
+            <span class="float-chip float-chip--1" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M14 3v5h5"/></svg>
+              A4 PDF · 2 pages
+            </span>
+            <span class="float-chip float-chip--2" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10 14"/><path d="M21 3 14.5 21l-4-7.5-7.5-4Z"/></svg>
+              Email · OneDrive · OneNote
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SCREENSHOTS ============ -->
+    <section class="section section--tight" id="screens">
+      <div class="blob blob--coral" style="width:300px;height:300px;top:-40px;right:-100px" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <h2>Screenshots</h2>
+          <p class="lead">These are from the current build, with sample scans in place of real documents.</p>
+        </div>
+      </div>
+      <div class="shots-wrap" data-reveal>
+        <div class="shots" tabindex="0" aria-label="Doc Scanner screenshots, scroll horizontally">
+          <figure>
+            <div class="phone"><div class="phone__notch" aria-hidden="true"></div><div class="phone__screen"><img src="../assets/img/doc-scanner/screen-home.webp" alt="Home screen with a Scan a document button and a Recent scans button" width="390" height="844"></div></div>
+            <figcaption>Home</figcaption>
+          </figure>
+          <figure>
+            <div class="phone"><div class="phone__notch" aria-hidden="true"></div><div class="phone__screen"><img src="../assets/img/doc-scanner/screen-send.webp" alt="Send screen: a two-page A4 PDF with format and destination choices and an Export button" loading="lazy" width="390" height="844"></div></div>
+            <figcaption>Send</figcaption>
+          </figure>
+          <figure>
+            <div class="phone"><div class="phone__notch" aria-hidden="true"></div><div class="phone__screen"><img src="../assets/img/doc-scanner/screen-recent.webp" alt="Recent scans: four sample scans listed with dates and page counts" loading="lazy" width="390" height="844"></div></div>
+            <figcaption>Recent scans</figcaption>
+          </figure>
+          <figure>
+            <div class="phone"><div class="phone__notch" aria-hidden="true"></div><div class="phone__screen"><img src="../assets/img/doc-scanner/screen-settings.webp" alt="Settings: groups for recipients, email defaults and scanning options" loading="lazy" width="390" height="844"></div></div>
+            <figcaption>Settings</figcaption>
+          </figure>
+        </div>
+        <div class="shots-nav">
+          <button type="button" data-shots-prev aria-label="Previous screenshot">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
+          </button>
+          <button type="button" data-shots-next aria-label="Next screenshot">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="bg-sand-100" id="features">
+      <svg class="wave-divider" viewBox="0 0 2880 90" preserveAspectRatio="none" aria-hidden="true" style="color:var(--sand-50)">
+        <path d="M0,0 H5760 V40 C5280,86 4800,56 4320,30 C3840,4 3360,76 2880,40 C2400,86 1920,56 1440,30 C960,4 480,76 0,40 Z" fill="currentColor"/>
+      </svg>
+      <div class="section section--tight">
+        <div class="blob blob--teal" style="width:340px;height:340px;bottom:-80px;left:-120px" aria-hidden="true"></div>
+        <div class="container">
+          <div class="section-head section-head--center" data-reveal>
+            <h2>What it does</h2>
+          </div>
+          <div class="card-grid card-grid--4" data-reveal-group="0.07">
+            <div class="clay-card">
+              <span class="icon-bubble icon-bubble--coral" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M4 12h16"/></svg></span>
+              <h3>Clean A4 pages</h3>
+              <p>The camera finds the edges of the page and squares it up, and you can choose colour, greyscale or a full clean that also removes stains and stray fingers from the shot.</p>
+            </div>
+            <div class="clay-card">
+              <span class="icon-bubble icon-bubble--teal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M14 3v5h5"/></svg></span>
+              <h3>PDF or JPEG</h3>
+              <p>A scan can be sent as one multi-page PDF or as separate JPEG images, with a compress option for when the file needs to be small.</p>
+            </div>
+            <div class="clay-card">
+              <span class="icon-bubble icon-bubble--sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10 14"/><path d="M21 3 14.5 21l-4-7.5-7.5-4Z"/></svg></span>
+              <h3>Several destinations at once</h3>
+              <p>Email, a folder on the phone, OneDrive and OneNote can be ticked in any combination on the send screen, and one Export sends the scan to all of them.</p>
+            </div>
+            <div class="clay-card">
+              <span class="icon-bubble icon-bubble--ocean" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg></span>
+              <h3>Saved recipients</h3>
+              <p>One or two regular recipients can be saved with a default subject and message, so the email is already written when the scan is finished.</p>
+            </div>
+            <div class="clay-card">
+              <span class="icon-bubble icon-bubble--coral" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+              <h3>Recent scans</h3>
+              <p>Earlier scans stay in a list where a tap opens one and a long press sends it again or renames it, and old scans can be kept until deleted or cleared out automatically.</p>
+            </div>
+            <div class="clay-card">
+              <span class="icon-bubble icon-bubble--teal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7Z"/></svg></span>
+              <h3>Automatic export</h3>
+              <p>When automatic export is switched on, a finished scan goes straight to the ticked destinations, and a second switch returns the app to the home screen afterwards.</p>
+            </div>
+            <div class="clay-card">
+              <span class="icon-bubble icon-bubble--sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9"/><path d="m17 6 3 3"/><path d="m14 9 2 2"/></svg></span>
+              <h3>One Microsoft sign-in</h3>
+              <p>A single sign-in covers both OneDrive and OneNote, with pickers for the folder and the notebook section.</p>
+            </div>
+            <div class="clay-card">
+              <span class="icon-bubble icon-bubble--ocean" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V5a2 2 0 0 1 2-2h7l9 9-9 9Z"/><circle cx="8" cy="8" r="1.5"/></svg></span>
+              <h3>File naming</h3>
+              <p>A prefix is set once and every scan is then named with the date and time, and any scan can be renamed before it is sent.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <svg class="wave-divider wave-divider--flip" viewBox="0 0 2880 90" preserveAspectRatio="none" aria-hidden="true" style="color:var(--sand-50)">
+        <path d="M0,0 H5760 V40 C5280,86 4800,56 4320,30 C3840,4 3360,76 2880,40 C2400,86 1920,56 1440,30 C960,4 480,76 0,40 Z" fill="currentColor"/>
+      </svg>
+    </section>
+
+    <!-- ============ HOW IT IS BUILT ============ -->
+    <section class="section section--tight" id="built">
+      <div class="container">
+        <div class="spec-sheet">
+          <div data-reveal="left">
+            <h2>How it is built</h2>
+            <p>The app has only three screens, so the front end is written in plain TypeScript without a framework.</p>
+            <p class="onward__label">Other apps</p>
+            <div class="onward">
+              <a class="btn btn--soft" href="lorrikeet.html">Lorrikeet</a>
+              <a class="btn btn--soft" href="travel-router.html">Travel Router</a>
+              <a class="btn btn--soft" href="../index.html#apps">All apps</a>
+            </div>
+          </div>
+          <dl class="spec" data-reveal="right" style="--d:.1s">
+              <div><dt>Built with</dt><dd>TypeScript and Vite, no framework</dd></div>
+              <div><dt>Android</dt><dd>Capacitor 8</dd></div>
+              <div><dt>Scanning</dt><dd>Google ML Kit document scanner</dd></div>
+              <div><dt>Cloud</dt><dd>Microsoft Graph for OneDrive and OneNote</dd></div>
+              <div><dt>Sign-in</dt><dd>Microsoft Entra</dd></div>
+              <div><dt>Output</dt><dd>A4 PDF or JPEG</dd></div>
+              <div><dt>Version</dt><dd>1.09</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT + FOOTER ============ -->
+    <div class="ink-band" id="support">
+      <svg class="wave-divider" viewBox="0 0 2880 90" preserveAspectRatio="none" aria-hidden="true" style="color:var(--sand-50)">
+        <path d="M0,0 H5760 V40 C5280,86 4800,56 4320,30 C3840,4 3360,76 2880,40 C2400,86 1920,56 1440,30 C960,4 480,76 0,40 Z" fill="currentColor"/>
+      </svg>
+      <section class="section section--tight">
+        <div class="container">
+          <div class="contact-card" data-reveal>
+            <h2>Contact</h2>
+            <p>Questions about Doc Scanner, or about having a similar tool built, can be sent to the address below.</p>
+            <a class="btn btn--coral" href="mailto:support@warrimoo.net?subject=Doc%20Scanner">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg>
+              support@warrimoo.net
+            </a>
+            <p style="font-size:.9rem;opacity:.65;margin-top:1.2rem">Doc Scanner is an independent tool, and OneDrive, OneNote and Microsoft Entra are trademarks of Microsoft Corporation. <a href="../terms.html">Terms of use</a></p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <div class="container">
+          <div>
+            <p class="footer-brand"><img src="../assets/img/favicon.svg" alt="" width="40" height="40">warrimoo</p>
+            <p class="footer-tag">An independent app developer in Port Macquarie, Australia.</p>
+          </div>
+          <div class="footer-cols">
+            <div class="footer-col">
+              <h4>Explore</h4>
+              <ul>
+                <li><a href="../index.html#apps">All apps</a></li>
+                <li><a href="treatmypet.html">TreatMyPet2</a></li>
+                <li><a href="treatbabs.html">Treat the Babs</a></li>
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="https://blog.warrimoo.net">Blog</a></li>
+                <li><a href="mailto:support@warrimoo.net">Contact</a></li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4>Legal</h4>
+              <ul>
+                <li><a href="../privacy.html">Privacy policy</a></li>
+                <li><a href="../terms.html">Terms of use</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="footer-base">
+            <span>© <span data-year>2026</span> Warrimoo. All rights reserved.</span>
+            <span>Eagle logo licensed <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license noopener">CC BY-NC-ND 4.0</a></span>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <button class="paw-fab" aria-label="Back to top">
+    <svg class="ring" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="26"/></svg>
+    <svg class="paw-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path transform="translate(0 1.1) scale(.375)" d="M32 13 C34 13 35.5 15 36.5 18 C43 16.5 51 14.5 59 16 L55.2 18.4 L58 19.4 L54.6 21.2 L56.6 22.6 L54 24.4 C49 23.2 43 24.6 38 29 L36 34 L38.5 40 L32 45 L25.5 40 L28 34 L26 29 C21 24.6 15 23.2 10 24.4 L7.4 22.6 L9.4 21.2 L6 19.4 L8.8 18.4 L5 16 C13 14.5 21 16.5 27.5 18 C28.5 15 30 13 32 13 Z"/>
+    </svg>
+  </button>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>

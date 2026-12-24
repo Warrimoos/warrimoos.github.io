@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- GitHub Pages can't send security headers, so CSP + referrer ship as meta tags -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Travel Router | A control page for a pocket router | Warrimoo</title>
+  <meta name="description" content="Travel Router is a control page, sized for a phone, for a pocket travel router. It joins hotel WiFi, gets through the login page, switches the VPN and shows what is connected. A personal build from Australian app studio Warrimoo.">
+  <meta name="theme-color" content="#16384C">
+  <link rel="canonical" href="https://warrimoo.net/apps/travel-router.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Travel Router | A control page for a pocket router">
+  <meta property="og:description" content="A control page, sized for a phone, for a pocket travel router: hotel WiFi, login pages, the VPN and connected devices.">
+  <meta property="og:url" content="https://warrimoo.net/apps/travel-router.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;500;600;700&family=Fredoka:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../index.html" aria-label="Warrimoo home">
+        <img class="brand__glyph" src="../assets/img/favicon.svg" alt="" width="38" height="38">
+        warrimoo
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../index.html#apps">Apps</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#contact">Contact</a>
+        <a href="https://blog.warrimoo.net">Blog</a>
+        <a class="nav-cta" href="../index.html#apps">Our apps</a>
+      </nav>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+    <a href="../index.html">Home</a>
+    <a href="../index.html#apps">All apps</a>
+    <a href="travel-router.html" aria-current="page">Travel Router</a>
+    <a href="../index.html#contact">Contact</a>
+    <a href="https://blog.warrimoo.net">Blog</a>
+    <svg class="mobile-nav__paw" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="color:var(--cream)">
+      <path transform="translate(0 1.1) scale(.375)" d="M32 13 C34 13 35.5 15 36.5 18 C43 16.5 51 14.5 59 16 L55.2 18.4 L58 19.4 L54.6 21.2 L56.6 22.6 L54 24.4 C49 23.2 43 24.6 38 29 L36 34 L38.5 40 L32 45 L25.5 40 L28 34 L26 29 C21 24.6 15 23.2 10 24.4 L7.4 22.6 L9.4 21.2 L6 19.4 L8.8 18.4 L5 16 C13 14.5 21 16.5 27.5 18 C28.5 15 30 13 32 13 Z"/>
+    </svg>
+  </nav>
+
+  <main id="main">
+
+    <!-- ============ APP HERO ============ -->
+    <section class="page-hero">
+      <svg class="page-hero__paws" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path transform="translate(0 1.1) scale(.375)" d="M32 13 C34 13 35.5 15 36.5 18 C43 16.5 51 14.5 59 16 L55.2 18.4 L58 19.4 L54.6 21.2 L56.6 22.6 L54 24.4 C49 23.2 43 24.6 38 29 L36 34 L38.5 40 L32 45 L25.5 40 L28 34 L26 29 C21 24.6 15 23.2 10 24.4 L7.4 22.6 L9.4 21.2 L6 19.4 L8.8 18.4 L5 16 C13 14.5 21 16.5 27.5 18 C28.5 15 30 13 32 13 Z"/>
+      </svg>
+      <div class="container">
+        <div class="showcase">
+          <div data-reveal>
+            <div class="app-title-row">
+              <span class="icon-bubble" style="background:#0F766E;color:#fff" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/></svg></span>
+              <div>
+                <h1 style="font-size:clamp(2.2rem,4.5vw + 1rem,3.6rem)">Travel Router</h1>
+                <span class="app-status" style="color:#7FDDD0">Personal build that runs on the router itself</span>
+              </div>
+            </div>
+            <p class="lead">Travel Router is a control page, sized for a phone, for a pocket travel router, and it is served by the router itself.</p>
+            <p>A travel router is a small box that joins the hotel WiFi once so that the phone, laptop and tablet do not each have to. The admin panel that comes with it is designed for someone sitting at a desk with a laptop, whereas this page is meant to be used on a phone while standing in a hotel corridor.</p>
+            <p>It covers the few jobs that come up while travelling: finding and joining the venue's WiFi, getting past the login page, switching the VPN and ad blocking, renaming your own network and seeing what is connected.</p>
+            <div class="page-cta">
+              <a class="btn btn--coral" href="#screens">
+                See the screenshots
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+              </a>
+              <a class="btn btn--ghost" href="../index.html#apps">All apps</a>
+            </div>
+            <p style="font-size:.9rem;opacity:.7;margin-top:1.2rem">Travel Router is a personal build for one model of router. The screenshots show the real page connected to a simulated router, so no real network appears in them.</p>
+          </div>
+          <div class="showcase__phone" data-reveal="pop" style="--d:.15s">
+            <div class="phone phone--float">
+              <div class="phone__notch" aria-hidden="true"></div>
+              <div class="phone__screen">
+                <img src="../assets/img/travel-router/screen-join.webp" alt="Travel Router page: status tiles for internet, WiFi, VPN and DNS above a list of nearby WiFi networks to join" width="390" height="844">
+              </div>
+            </div>
+            <span class="float-chip float-chip--1" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/></svg>
+              Hotel WiFi joined
+            </span>
+            <span class="float-chip float-chip--2" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="11" height="16" rx="2"/><rect x="16.5" y="9" width="5" height="7" rx="1.5"/><path d="M7 17h3"/></svg>
+              4 devices online
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SCREENSHOTS ============ -->
+    <section class="section section--tight" id="screens">
+      <div class="blob blob--coral" style="width:300px;height:300px;top:-40px;right:-100px" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <h2>Screenshots</h2>
+          <p class="lead">The page is shown here connected to a simulated router, so that no real network details appear.</p>
+        </div>
+      </div>
+      <div class="shots-wrap" data-reveal>
+        <div class="shots" tabindex="0" aria-label="Travel Router screenshots, scroll horizontally">
+          <figure>
+            <div class="phone"><div class="phone__notch" aria-hidden="true"></div><div class="phone__screen"><img src="../assets/img/travel-router/screen-join.webp" alt="Status tiles and the Join hotel or airport WiFi card with five sample networks" width="390" height="844"></div></div>
+            <figcaption>Status and joining WiFi</figcaption>
+          </figure>
+          <figure>
+            <div class="phone"><div class="phone__notch" aria-hidden="true"></div><div class="phone__screen"><img src="../assets/img/travel-router/screen-hotel.webp" alt="Hotel login page card: four numbered steps and a Start hotel login button" loading="lazy" width="390" height="844"></div></div>
+            <figcaption>Hotel login</figcaption>
+          </figure>
+          <figure>
+            <div class="phone"><div class="phone__notch" aria-hidden="true"></div><div class="phone__screen"><img src="../assets/img/travel-router/screen-vpn.webp" alt="VPN card: the VPN switched on, a server picker, and switches for auto-switch, kill switch and ad blocking" loading="lazy" width="390" height="844"></div></div>
+            <figcaption>VPN and ad blocking</figcaption>
+          </figure>
+          <figure>
+            <div class="phone"><div class="phone__notch" aria-hidden="true"></div><div class="phone__screen"><img src="../assets/img/travel-router/screen-wifi.webp" alt="My router's WiFi card: network name, password and the Home WiFi twin switch" loading="lazy" width="390" height="844"></div></div>
+            <figcaption>Your own network</figcaption>
+          </figure>
+          <figure>
+            <div class="phone"><div class="phone__notch" aria-hidden="true"></div><div class="phone__screen"><img src="../assets/img/travel-router/screen-devices.webp" alt="Devices connected card: four sample devices with their download rates and Block buttons" loading="lazy" width="390" height="844"></div></div>
+            <figcaption>Connected devices</figcaption>
+          </figure>
+        </div>
+        <div class="shots-nav">
+          <button type="button" data-shots-prev aria-label="Previous screenshot">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
+          </button>
+          <button type="button" data-shots-next aria-label="Next screenshot">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="bg-sand-100" id="features">
+      <svg class="wave-divider" viewBox="0 0 2880 90" preserveAspectRatio="none" aria-hidden="true" style="color:var(--sand-50)">
+        <path d="M0,0 H5760 V40 C5280,86 4800,56 4320,30 C3840,4 3360,76 2880,40 C2400,86 1920,56 1440,30 C960,4 480,76 0,40 Z" fill="currentColor"/>
+      </svg>
+      <div class="section section--tight">
+        <div class="blob blob--teal" style="width:340px;height:340px;bottom:-80px;left:-120px" aria-hidden="true"></div>
+        <div class="container">
+          <div class="section-head section-head--center" data-reveal>
+            <h2>What it does</h2>
+          </div>
+          <div class="card-grid card-grid--4" data-reveal-group="0.07">
+            <div class="clay-card">
+              <span class="icon-bubble icon-bubble--coral" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/></svg></span>
+              <h3>Joining the venue's WiFi</h3>
+              <p>The page scans for networks and joins the one you tap, and because passwords are saved on the router, a network you have used before reconnects without being asked.</p>
+            </div>
+            <div class="clay-card">
+              <span class="icon-bubble icon-bubble--teal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4"/><path d="M3 12h11"/><path d="m10 8 4 4-4 4"/></svg></span>
+              <h3>Hotel login pages</h3>
+              <p>A four-step helper pauses the VPN and encrypted DNS, opens the venue's login page, and switches both back on once you are through.</p>
+            </div>
+            <div class="clay-card">
+              <span class="icon-bubble icon-bubble--sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h13"/><path d="m14 5 3 3-3 3"/><path d="M20 16H7"/><path d="m10 13-3 3 3 3"/></svg></span>
+              <h3>One device per room</h3>
+              <p>Some hotels allow only one device per room, so the router can borrow the address of the phone that is already logged in and be counted as that device.</p>
+            </div>
+            <div class="clay-card">
+              <span class="icon-bubble icon-bubble--ocean" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="10" rx="5"/><circle cx="16" cy="12" r="3"/></svg></span>
+              <h3>VPN switch</h3>
+              <p>A single switch turns the VPN and encrypted DNS on or off, and a picker chooses which server to use.</p>
+            </div>
+            <div class="clay-card">
+              <span class="icon-bubble icon-bubble--coral" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h5l2-4 3 8 2-4h8"/></svg></span>
+              <h3>VPN watchdog</h3>
+              <p>If the chosen VPN stops passing traffic, the page tries the others in turn. A script on the router repeats that check every two minutes while the page is closed, and leaves a note saying what it did.</p>
+            </div>
+            <div class="clay-card">
+              <span class="icon-bubble icon-bubble--teal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m5.6 5.6 12.8 12.8"/></svg></span>
+              <h3>Kill switch and ad blocking</h3>
+              <p>An optional kill switch stops traffic if the VPN drops, and ad blocking runs through encrypted DNS for every connected device.</p>
+            </div>
+            <div class="clay-card">
+              <span class="icon-bubble icon-bubble--sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11 12 4l8 7"/><path d="M6 10v9h12v-9"/></svg></span>
+              <h3>Home WiFi twin</h3>
+              <p>The router can broadcast a second network with the name and password of your home WiFi, so that your devices join it on their own while you are away.</p>
+            </div>
+            <div class="clay-card">
+              <span class="icon-bubble icon-bubble--ocean" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="11" height="16" rx="2"/><rect x="16.5" y="9" width="5" height="7" rx="1.5"/><path d="M7 17h3"/></svg></span>
+              <h3>Connected devices</h3>
+              <p>The page lists what is online and how much each device is downloading, and lets you block anything you do not recognise.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <svg class="wave-divider wave-divider--flip" viewBox="0 0 2880 90" preserveAspectRatio="none" aria-hidden="true" style="color:var(--sand-50)">
+        <path d="M0,0 H5760 V40 C5280,86 4800,56 4320,30 C3840,4 3360,76 2880,40 C2400,86 1920,56 1440,30 C960,4 480,76 0,40 Z" fill="currentColor"/>
+      </svg>
+    </section>
+
+    <!-- ============ HOW IT IS BUILT ============ -->
+    <section class="section section--tight" id="built">
+      <div class="container">
+        <div class="spec-sheet">
+          <div data-reveal="left">
+            <h2>How it is built</h2>
+            <p>The page is a single HTML file with no outside libraries, because the place it is needed most is a hotel that has not yet given you an internet connection.</p>
+            <p class="onward__label">Other apps</p>
+            <div class="onward">
+              <a class="btn btn--soft" href="lorrikeet.html">Lorrikeet</a>
+              <a class="btn btn--soft" href="doc-scanner.html">Doc Scanner</a>
+              <a class="btn btn--soft" href="../index.html#apps">All apps</a>
+            </div>
+          </div>
+          <dl class="spec" data-reveal="right" style="--d:.1s">
+              <div><dt>Hardware</dt><dd>GL.iNet GL-MT300N-V2 pocket router</dd></div>
+              <div><dt>The page</dt><dd>One HTML file, plain JavaScript, no outside libraries</dd></div>
+              <div><dt>Served by</dt><dd>The router's own web server</dd></div>
+              <div><dt>Talks to</dt><dd>The router's built-in admin API</dd></div>
+              <div><dt>Watchdog</dt><dd>A shell script on the router, run every two minutes</dd></div>
+              <div><dt>VPN</dt><dd>WireGuard and OpenVPN profiles</dd></div>
+              <div><dt>Extras</dt><dd>A one-page cheat sheet, linked from the page</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT + FOOTER ============ -->
+    <div class="ink-band" id="support">
+      <svg class="wave-divider" viewBox="0 0 2880 90" preserveAspectRatio="none" aria-hidden="true" style="color:var(--sand-50)">
+        <path d="M0,0 H5760 V40 C5280,86 4800,56 4320,30 C3840,4 3360,76 2880,40 C2400,86 1920,56 1440,30 C960,4 480,76 0,40 Z" fill="currentColor"/>
+      </svg>
+      <section class="section section--tight">
+        <div class="container">
+          <div class="contact-card" data-reveal>
+            <h2>Contact</h2>
+            <p>Questions about Travel Router, or about having something similar built, can be sent to the address below.</p>
+            <a class="btn btn--coral" href="mailto:support@warrimoo.net?subject=Travel%20Router">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg>
+              support@warrimoo.net
+            </a>
+            <p style="font-size:.9rem;opacity:.65;margin-top:1.2rem">Travel Router is an independent personal project and is not affiliated with or endorsed by GL.iNet. <a href="../terms.html">Terms of use</a></p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <div class="container">
+          <div>
+            <p class="footer-brand"><img src="../assets/img/favicon.svg" alt="" width="40" height="40">warrimoo</p>
+            <p class="footer-tag">An independent app developer in Port Macquarie, Australia.</p>
+          </div>
+          <div class="footer-cols">
+            <div class="footer-col">
+              <h4>Explore</h4>
+              <ul>
+                <li><a href="../index.html#apps">All apps</a></li>
+                <li><a href="treatmypet.html">TreatMyPet2</a></li>
+                <li><a href="treatbabs.html">Treat the Babs</a></li>
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="https://blog.warrimoo.net">Blog</a></li>
+                <li><a href="mailto:support@warrimoo.net">Contact</a></li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4>Legal</h4>
+              <ul>
+                <li><a href="../privacy.html">Privacy policy</a></li>
+                <li><a href="../terms.html">Terms of use</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="footer-base">
+            <span>© <span data-year>2026</span> Warrimoo. All rights reserved.</span>
+            <span>Eagle logo licensed <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license noopener">CC BY-NC-ND 4.0</a></span>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <button class="paw-fab" aria-label="Back to top">
+    <svg class="ring" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="26"/></svg>
+    <svg class="paw-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path transform="translate(0 1.1) scale(.375)" d="M32 13 C34 13 35.5 15 36.5 18 C43 16.5 51 14.5 59 16 L55.2 18.4 L58 19.4 L54.6 21.2 L56.6 22.6 L54 24.4 C49 23.2 43 24.6 38 29 L36 34 L38.5 40 L32 45 L25.5 40 L28 34 L26 29 C21 24.6 15 23.2 10 24.4 L7.4 22.6 L9.4 21.2 L6 19.4 L8.8 18.4 L5 16 C13 14.5 21 16.5 27.5 18 C28.5 15 30 13 32 13 Z"/>
+    </svg>
+  </button>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>
