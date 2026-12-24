@@ -1,11 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <rect x="2" y="2" width="60" height="60" rx="16" fill="#16384C"/>
-  <!-- toe beans -->
-  <ellipse cx="20" cy="22" rx="6" ry="8" fill="#FFF9EE"/>
-  <ellipse cx="32" cy="18" rx="6" ry="8" fill="#FF6F5E"/>
-  <ellipse cx="44" cy="22" rx="6" ry="8" fill="#FFF9EE"/>
-  <!-- main pad with wave-cut bottom -->
-  <path d="M16 40 Q16 30 32 30 Q48 30 48 40 Q48 47 44 50 Q40 47 36 50 Q32 53 28 50 Q24 47 20 50 Q16 47 16 40 Z" fill="#FFF9EE"/>
+  <!-- soaring wedge-tailed eagle: Warrimoo means "eagles nearby" -->
+  <path transform="translate(3.2 2.2) scale(0.9)" d="M32 13 C34 13 35.5 15 36.5 18 C43 16.5 51 14.5 59 16 L55.2 18.4 L58 19.4 L54.6 21.2 L56.6 22.6 L54 24.4 C49 23.2 43 24.6 38 29 L36 34 L38.5 40 L32 45 L25.5 40 L28 34 L26 29 C21 24.6 15 23.2 10 24.4 L7.4 22.6 L9.4 21.2 L6 19.4 L8.8 18.4 L5 16 C13 14.5 21 16.5 27.5 18 C28.5 15 30 13 32 13 Z" fill="#FFF9EE"/>
   <!-- wave underline -->
-  <path d="M14 56 Q18 52 23 56 T32 56 T41 56 T50 56" fill="none" stroke="#13A89E" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M14 54 Q18 50 23 54 T32 54 T41 54 T50 54" fill="none" stroke="#13A89E" stroke-width="3.5" stroke-linecap="round"/>
 </svg>

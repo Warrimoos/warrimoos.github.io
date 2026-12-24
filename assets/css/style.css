@@ -1061,6 +1061,43 @@ a.clay-card { text-decoration: none; color: inherit; display: block; }
   color: var(--lagoon-700);
 }
 
+/* app library: grouped cards for everything beyond the two store apps */
+.app-group {
+  position: relative;
+  z-index: 1;
+  margin-top: clamp(3.5rem, 8vw, 5.5rem);
+}
+.app-group__head { max-width: 640px; margin-bottom: 1.6rem; }
+.app-group__head h3 { margin-bottom: 0.35rem; }
+.app-group__head p:last-child { color: var(--ink-soft); }
+
+.app-card { display: flex; flex-direction: column; gap: 0.7rem; }
+.app-card__top { display: flex; align-items: center; gap: 0.9rem; }
+.app-card__top .icon-bubble { margin-bottom: 0; flex: 0 0 auto; }
+.app-card h3 { margin: 0; font-size: 1.25rem; }
+.app-card__status {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--lagoon-700);
+}
+.app-card p { margin: 0; }
+.app-card__tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: auto; padding-top: 0.5rem; }
+.app-card__tags span {
+  padding: 0.28rem 0.7rem;
+  background: var(--sand-100);
+  border: 1.5px solid var(--sand-300);
+  border-radius: var(--r-pill);
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 0.8rem;
+  color: var(--ink);
+}
+.app-card a { font-weight: 600; }
+
 /* phone mockup */
 .phone {
   position: relative;
