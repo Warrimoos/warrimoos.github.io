@@ -64,7 +64,7 @@
         <p class="lead">The short version: our apps store your data on your device unless you turn on sharing, and this website has no advertising or analytics trackers.</p>
         <span class="meta-chip">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="3"/><path d="M8 3v4m8-4v4M4 11h16"/></svg>
-          Effective date: 24 December 2026
+          Effective date: 29 December 2026
         </span>
       </div>
     </section>
@@ -136,7 +136,7 @@
           <h3>Optional online features (all off by default)</h3>
           <p>Each of these uses the internet once you switch it on. With all of them off, what you enter is stored on your device.</p>
           <ul>
-            <li><strong>Sharing:</strong> household sharing in TreatMyPet2 and family sharing in Treat the Babs let the people you invite see the same records in near real time. You sign in with Google, with Apple, or with an email sign-in link (handled by Firebase Authentication; with Sign in with Apple you can hide your real email address). Your records and small photo thumbnails are then stored in and synced through <strong>Google Firebase</strong>, while full-size photos stay on the device that took them. People who sign in and enter your share code can see them, so give that code only to people you trust. Treat the Babs may also send household members a short notification when something changes. You can leave a share or sign out at any time, after which your data stays on each device but no longer syncs.</li>
+            <li><strong>Sharing:</strong> household sharing in TreatMyPet2 and family sharing in Treat the Babs let the people you invite see the same records in near real time. You sign in with Google, with Apple, or with an email sign-in link (handled by Firebase Authentication; with Sign in with Apple you can hide your real email address). Your records and small photo thumbnails are then stored in and synced through <strong>Google Firebase</strong>, while full-size photos stay on the device that took them. People who sign in and enter your share code can see them, so give that code only to people you trust. Treat the Babs may also send household members a short notification when something changes. To deliver these, a notification token for your device is stored in Firebase, linked to your sign-in. The app removes it when you delete your account. You can leave a share or sign out at any time, after which your data stays on each device but no longer syncs.</li>
             <li><strong>Pet safety alerts (TreatMyPet2):</strong> if you turn on pet safety alerts, the app registers for push notifications through Firebase Cloud Messaging. Your device's notification token and, if you have entered them, your postcode and your pets' species are used to target alerts by area and animal. Turning alerts off unsubscribes the device.</li>
             <li><strong>Newsletter (TreatMyPet2):</strong> if you tick "Pet health updates" and give your email, the name, email and postcode you enter are sent to <strong>HubSpot</strong>, our email provider, with double opt-in (nothing is sent until you click the confirmation link). The details are used for pet-health updates and occasional offers from Warrimoo, and you can unsubscribe from any email or ask us to remove you.</li>
           </ul>
@@ -148,7 +148,7 @@
           <p>Our apps request the following device permissions:</p>
           <ul>
             <li><strong>Notifications:</strong> to deliver dose and care reminders you schedule. Reminders are generated locally on your device.</li>
-            <li><strong>Photos / camera</strong> (optional): to add a photo to a pet's profile. Photos are kept in the app's local storage.</li>
+            <li><strong>Photos / camera</strong> (optional): to add a photo to a pet's profile in TreatMyPet2 or a person's profile in Treat the Babs. Full-size photos stay on your device; if you turn on sharing, a small thumbnail is synced to the people in your share.</li>
             <li><strong>Files / storage</strong> (optional): to save or restore backup files you create, and to export reports.</li>
           </ul>
           <p>You can decline or revoke any permission in your device settings; the related features will then be unavailable.</p>
@@ -170,7 +170,7 @@
           <h2 id="retention">10. Data retention and deletion</h2>
           <ul>
             <li><strong>App data:</strong> is stored on your device until you delete it. You can delete individual records in the app, clear the app's data in your device settings, or uninstall the app. Remember that backup files you've exported are separate copies; delete those wherever you saved them.</li>
-            <li><strong>Synced data:</strong> if you use sharing, the synced copy in Firebase is kept while your account is active. You can delete synced records in the app, leave the share, or delete your sharing account from the app's sharing screen (or by emailing us). Deleting your account removes your sign-in; records already shared with a household stay with that household.</li>
+            <li><strong>Synced data:</strong> if you use sharing, the synced copy in Firebase is kept while your account is active. You can delete synced records in the app, leave the share, or delete your sharing account from the app's sharing screen (or by emailing us). Deleting your account removes your sign-in and takes you out of any share. If other people are still in the share, the shared records stay with them. If you are the last person in the share, the shared records are erased from Firebase. Records on your own device stay there until you delete them. Leaving a share or signing out does not erase the synced copy; if you leave as the last person without deleting your account, email us to have it removed.</li>
             <li><strong>Newsletter:</strong> your details are kept by HubSpot until you unsubscribe or ask us to remove you.</li>
             <li><strong>Email:</strong> we keep support correspondence for as long as it is needed to help you and improve the apps, and you can ask us to delete it.</li>
           </ul>
